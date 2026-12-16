@@ -1,4 +1,4 @@
-# Rotating Arena Survival — React Game
+# rotating-arena — Rotating Arena Survival
 
 ## Run locally
 1. Install Node.js 18+.
