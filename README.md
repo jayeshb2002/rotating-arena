@@ -16,6 +16,11 @@ npm run build
 ```
 The production site is generated in `dist/`.
 
+## Host on GitHub Pages
+Before the first deployment, open **Settings → Pages** and set the source to **GitHub Actions**. After that, the workflow deploys `main` automatically after each push.
+
+The site URL is <https://jayeshb2002.github.io/rotating-arena/>.
+
 ## Gameplay
 - 20 team badges surround the arena, with circle, triangle, square, hexagon and octagon arena options.
 - A neon white paddle rotates in the middle.
