@@ -17,7 +17,7 @@ npm run build
 The production site is generated in `dist/`.
 
 ## Host on GitHub Pages
-GitHub Actions builds and deploys `main` to Pages after each push.
+Set the repository Pages source to **GitHub Actions** in **Settings → Pages**. GitHub Actions then builds and deploys `main` after each push.
 
 The site URL is <https://jayeshb2002.github.io/rotating-arena/>.
 
